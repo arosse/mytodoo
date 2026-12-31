@@ -4,7 +4,7 @@ lang: fr
 {% include legal_languages.html app="testcircle" %}
 
 # Politique de confidentialité
-*Dernière mise à jour : novembre 2026*
+*Dernière mise à jour : décembre 2026*
 
 **TestCircle** est développée par **GreenAnt Apps**, responsable du traitement des données personnelles traitées via l'application (contact : greenantapps@gmail.com).
 
@@ -61,7 +61,7 @@ Nous utilisons vos informations uniquement pour faire fonctionner la plateforme 
 - Pour générer un résumé des commentaires reçus sur votre application à l'aide de l'IA
 - Pour traduire automatiquement les commentaires des testeurs dans la langue de l'application du développeur
 - Pour traduire automatiquement les messages dans la langue de l'application du destinataire, lorsque l'expéditeur ou le destinataire a activé l'option « Traduction automatique » de la messagerie (activée par défaut, elle peut être désactivée dans n'importe quelle conversation)
-- Pour détecter et traiter les abus, le harcèlement ou les contenus de faible qualité (via notre système de signalement des commentaires de test, les messages de vérification du texte des messages et les signalements reçus par e-mail)
+- Pour détecter et traiter les abus, le harcèlement ou les contenus de faible qualité (via notre système de signalement des commentaires de test, y compris une vérification des commentaires signalés assistée par l'IA, les messages de vérification du texte des messages et les signalements reçus par e-mail)
 
 Nous ne vendons pas vos données, ne les utilisons pas à des fins publicitaires et ne les partageons pas avec des tiers, sauf dans les cas décrits à la section 3.
 
@@ -72,7 +72,7 @@ Nous ne vendons pas vos données, ne les utilisons pas à des fins publicitaires
 TestCircle utilise les services tiers suivants :
 
 - **Firebase (Google)** : authentification, base de données, stockage de fichiers et notifications push. Soumis aux règles de confidentialité de Google : [policies.google.com/privacy](https://policies.google.com/privacy).
-- **Google AI (API Gemini)** : utilisée pour (1) générer un résumé des commentaires des testeurs pour les développeurs, (2) traduire automatiquement les commentaires des testeurs dans la langue de l'application du développeur et (3) traduire les messages lorsque l'expéditeur ou le destinataire a activé l'option « Traduction automatique » de la messagerie (activée par défaut). Seul le texte à résumer ou à traduire est envoyé à ces fins (avec la langue de traduction) : aucun nom, e-mail, information de compte ni autre identifiant. Ce traitement est mentionné dans cette politique conformément aux exigences du RGPD.
+- **Google AI (API Gemini)** : utilisée pour (1) générer un résumé des commentaires des testeurs pour les développeurs, (2) traduire automatiquement les commentaires des testeurs dans la langue de l'application du développeur, (3) traduire les messages lorsque l'expéditeur ou le destinataire a activé l'option « Traduction automatique » de la messagerie (activée par défaut) et (4) vérifier les commentaires signalés : si le signalement est justifié, et si les commentaires récents du testeur signalé montrent clairement une tendance à des commentaires bâclés ou inappropriés. Cela peut entraîner un avertissement automatique, mais les comptes ne sont jamais suspendus automatiquement. Seul le texte à résumer, à traduire ou à vérifier est envoyé à ces fins, avec la langue de traduction ou, pour les commentaires signalés, le nom des applications, le motif du signalement et, si nécessaire, les captures d'écran envoyées comme preuve de test de cette application : aucun nom, e-mail, information de compte ni autre identifiant. Ce traitement est mentionné dans cette politique conformément aux exigences du RGPD.
 - **Google Play** : les testeurs accèdent à votre application via le canal de test fermé du Play Store.
 - **Google Play Billing** : traite les achats intégrés (crédits, boosts de visibilité et pourboires de soutien facultatifs). Google gère vos informations de paiement ; nous ne recevons qu'une confirmation d'achat.
 

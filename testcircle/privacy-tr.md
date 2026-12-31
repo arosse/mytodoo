@@ -4,7 +4,7 @@ lang: tr
 {% include legal_languages.html app="testcircle" %}
 
 # Gizlilik Politikası
-*Son güncelleme: Kasım 2026*
+*Son güncelleme: Aralık 2026*
 
 **TestCircle**, uygulama aracılığıyla işlenen kişisel verilerin veri sorumlusu olan **GreenAnt Apps** tarafından geliştirilmektedir (iletişim: greenantapps@gmail.com).
 
@@ -61,7 +61,7 @@ Bilgilerinizi yalnızca TestCircle platformunu işletmek için kullanırız:
 - Uygulamanız için alınan geri bildirimlerin yapay zeka destekli bir özetini oluşturmak için
 - Test kullanıcılarının geri bildirimlerini geliştiricinin uygulama diline otomatik olarak çevirmek için
 - Sohbet mesajlarını, gönderenin veya alıcının sohbetteki "Otomatik çeviri" seçeneğini açık tutması durumunda alıcının uygulama diline otomatik olarak çevirmek için (varsayılan olarak açıktır ve herhangi bir sohbette kapatılabilir)
-- İstismarı, tacizi veya düşük kaliteli içeriği tespit etmek ve gidermek için (test geri bildirimleri için uygulama içi bildirim sistemimiz, mesajlar için metin doğrulama istemleri ve e-posta ile gelen bildirimler aracılığıyla)
+- İstismarı, tacizi veya düşük kaliteli içeriği tespit etmek ve gidermek için (test geri bildirimleri için, bildirilen geri bildirimlerin yapay zeka destekli kontrolünü de içeren uygulama içi bildirim sistemimiz, mesajlar için metin doğrulama istemleri ve e-posta ile gelen bildirimler aracılığıyla)
 
 Verilerinizi satmayız, reklam amacıyla kullanmayız ve 3. Bölümde açıklananlar dışında üçüncü taraflarla paylaşmayız.
 
@@ -72,7 +72,7 @@ Verilerinizi satmayız, reklam amacıyla kullanmayız ve 3. Bölümde açıklana
 TestCircle aşağıdaki üçüncü taraf hizmetleri kullanır:
 
 - **Firebase (Google):** kimlik doğrulama, veritabanı, dosya depolama ve anlık bildirimler. Google'ın Gizlilik Politikası'na tabidir: [policies.google.com/privacy](https://policies.google.com/privacy).
-- **Google AI (Gemini API):** (1) geliştiriciler için test kullanıcılarının geri bildirimlerinin özetini oluşturmak, (2) test kullanıcılarının geri bildirimlerini geliştiricinin uygulama diline otomatik olarak çevirmek ve (3) gönderenin veya alıcının sohbetteki "Otomatik çeviri" seçeneğini açık tutması durumunda sohbet mesajlarını çevirmek için kullanılır (varsayılan olarak açıktır). Bu amaçlarla yalnızca özetlenecek veya çevrilecek metin gönderilir (çevrilecek dille birlikte); ad, e-posta, hesap bilgisi veya başka bir tanımlayıcı gönderilmez. Bu işleme hakkındaki not, GDPR gereklilikleri uyarınca bu politikaya eklenmiştir.
+- **Google AI (Gemini API):** (1) geliştiriciler için test kullanıcılarının geri bildirimlerinin özetini oluşturmak, (2) test kullanıcılarının geri bildirimlerini geliştiricinin uygulama diline otomatik olarak çevirmek, (3) gönderenin veya alıcının sohbetteki "Otomatik çeviri" seçeneğini açık tutması durumunda sohbet mesajlarını çevirmek (varsayılan olarak açıktır) ve (4) bildirilen geri bildirimleri kontrol etmek için kullanılır: bildirimin haklı olup olmadığı ve bildirilen test kullanıcısının son geri bildirimlerinin açık bir özensiz veya uygunsuz geri bildirim örüntüsü gösterip göstermediği. Bu, otomatik bir uyarıya yol açabilir ancak hesaplar hiçbir zaman otomatik olarak askıya alınmaz. Bu amaçlarla yalnızca özetlenecek, çevrilecek veya kontrol edilecek metin gönderilir; buna çevrilecek dil veya bildirilen geri bildirimler için uygulama adları, bildirim nedeni ve gerektiğinde o uygulamanın test edildiğine dair kanıt olarak gönderilen ekran görüntüleri eşlik eder. Ad, e-posta, hesap bilgisi veya başka bir tanımlayıcı gönderilmez. Bu işleme hakkındaki not, GDPR gereklilikleri uyarınca bu politikaya eklenmiştir.
 - **Google Play:** test kullanıcıları uygulamanıza Google Play Store kapalı test kanalı üzerinden erişir.
 - **Google Play Billing:** uygulama içi satın alımları (Krediler, görünürlük boostları ve isteğe bağlı destek bahşişleri) işler. Ödeme bilgilerinizi Google yönetir; biz yalnızca satın alma onayını alırız.
 

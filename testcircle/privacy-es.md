@@ -4,7 +4,7 @@ lang: es
 {% include legal_languages.html app="testcircle" %}
 
 # Política de privacidad
-*Última actualización: noviembre de 2026*
+*Última actualización: diciembre de 2026*
 
 **TestCircle** es desarrollada por **GreenAnt Apps**, responsable del tratamiento de los datos personales tratados a través de la aplicación (contacto: greenantapps@gmail.com).
 
@@ -61,7 +61,7 @@ Usamos tu información únicamente para operar la plataforma TestCircle:
 - Para generar un resumen asistido por IA de los comentarios recibidos sobre tu aplicación
 - Para traducir automáticamente los comentarios de los probadores al idioma de la aplicación del desarrollador
 - Para traducir automáticamente los mensajes del chat al idioma de la aplicación del destinatario, cuando el remitente o el destinatario tiene activada la opción "Traducción automática" del chat (está activada por defecto y puede desactivarse en cualquier chat)
-- Para detectar y abordar abusos, acoso o contenido de baja calidad (mediante nuestro sistema de denuncias integrado para los comentarios de prueba, las solicitudes de verificación de texto para los mensajes y los informes de usuarios por correo electrónico)
+- Para detectar y abordar abusos, acoso o contenido de baja calidad (mediante nuestro sistema de denuncias integrado para los comentarios de prueba, incluida una revisión asistida por IA de los comentarios denunciados, las solicitudes de verificación de texto para los mensajes y los informes de usuarios por correo electrónico)
 
 No vendemos tus datos, no los usamos con fines publicitarios ni los compartimos con terceros, salvo en lo descrito en la Sección 3.
 
@@ -72,7 +72,7 @@ No vendemos tus datos, no los usamos con fines publicitarios ni los compartimos 
 TestCircle utiliza los siguientes servicios de terceros:
 
 - **Firebase (Google)**: autenticación, base de datos, almacenamiento de archivos y notificaciones push. Sujeto a la Política de Privacidad de Google en [policies.google.com/privacy](https://policies.google.com/privacy).
-- **Google AI (API de Gemini)**: se utiliza para (1) generar un resumen de los comentarios de los probadores para los desarrolladores, (2) traducir automáticamente los comentarios de los probadores al idioma de la aplicación del desarrollador y (3) traducir los mensajes del chat cuando el remitente o el destinatario tiene activada la opción "Traducción automática" del chat (activada por defecto). Para estos fines solo se envía el texto que se va a resumir o traducir (junto con el idioma de destino), sin nombre, correo electrónico, datos de la cuenta ni ningún otro identificador. Se incluye en esta política una nota sobre este tratamiento en cumplimiento de los requisitos del RGPD.
+- **Google AI (API de Gemini)**: se utiliza para (1) generar un resumen de los comentarios de los probadores para los desarrolladores, (2) traducir automáticamente los comentarios de los probadores al idioma de la aplicación del desarrollador, (3) traducir los mensajes del chat cuando el remitente o el destinatario tiene activada la opción "Traducción automática" del chat (activada por defecto) y (4) revisar los comentarios denunciados: si la denuncia está justificada y si los comentarios recientes del probador denunciado muestran un patrón claro de comentarios inapropiados o hechos sin esfuerzo. Esto puede dar lugar a una advertencia automática, pero las cuentas nunca se suspenden automáticamente. Para estos fines solo se envía el texto que se va a resumir, traducir o revisar, junto con el idioma de destino o, en el caso de los comentarios denunciados, los nombres de las aplicaciones, el motivo de la denuncia y, cuando sea necesario, las capturas de pantalla enviadas como prueba de haber probado esa aplicación, sin nombre, correo electrónico, datos de la cuenta ni ningún otro identificador. Se incluye en esta política una nota sobre este tratamiento en cumplimiento de los requisitos del RGPD.
 - **Google Play**: los probadores acceden a tu aplicación a través de la pista de prueba cerrada de Google Play Store.
 - **Google Play Billing**: procesa las compras dentro de la aplicación (créditos, impulsos de visibilidad y propinas de apoyo opcionales). Google gestiona tus datos de pago; nosotros solo recibimos una confirmación de compra.
 

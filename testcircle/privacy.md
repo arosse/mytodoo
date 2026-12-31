@@ -4,7 +4,7 @@ lang: en
 {% include legal_languages.html app="testcircle" %}
 
 # Privacy Policy
-*Last updated: November 2026*
+*Last updated: December 2026*
 
 **TestCircle** is developed by **GreenAnt Apps**, which is the controller of the personal data processed through the app (contact: greenantapps@gmail.com).
 
@@ -61,7 +61,7 @@ We use your information solely to operate the TestCircle platform:
 - To generate an AI-assisted summary of feedback received on your app
 - To automatically translate tester feedback into the developer's app language
 - To automatically translate chat messages into the recipient's app language, when the sender or the recipient has the chat's "Automatic translation" option on (it is on by default and can be turned off in any chat)
-- To detect and address abuse, harassment, or low-quality content (via our in-app flag system for testing feedback, text verification prompts for messages, and user email reports)
+- To detect and address abuse, harassment, or low-quality content (via our in-app flag system for testing feedback, including an AI-assisted check of reported feedback, text verification prompts for messages, and user email reports)
 
 We do not sell your data, use it for advertising, or share it with third parties except as described in Section 3.
 
@@ -72,7 +72,7 @@ We do not sell your data, use it for advertising, or share it with third parties
 TestCircle uses the following third-party services:
 
 - **Firebase (Google)** — authentication, database, file storage, and push notifications. Subject to Google's Privacy Policy at [policies.google.com/privacy](https://policies.google.com/privacy).
-- **Google AI (Gemini API)** — used to (1) generate a summary of tester feedback for developers, (2) automatically translate tester feedback into the developer's app language, and (3) translate chat messages when the sender or the recipient has the chat's "Automatic translation" option on (on by default). Only the text being summarized or translated is sent for these purposes (with the language to translate into) — no name, email, account information, or other identifier. A note about this processing is included in this policy in compliance with GDPR requirements.
+- **Google AI (Gemini API)** — used to (1) generate a summary of tester feedback for developers, (2) automatically translate tester feedback into the developer's app language, (3) translate chat messages when the sender or the recipient has the chat's "Automatic translation" option on (on by default), and (4) check reported feedback: whether the report is justified, and whether the reported tester's recent feedback shows a clear pattern of low effort or inappropriate feedback. This can lead to an automatic warning, but accounts are never suspended automatically. Only the text being summarised, translated or checked is sent for these purposes, with the language to translate into or, for reported feedback, the app names, the reason for the report and, when needed, the screenshots sent as proof of testing that app — no name, email, account information, or other identifier. A note about this processing is included in this policy in compliance with GDPR requirements.
 - **Google Play** — testers access your app via the Google Play Store closed testing track.
 - **Google Play Billing** — processes in-app purchases (Credits, visibility boosts and optional support tips). Google handles your payment details; we receive only a purchase confirmation.
 
@@ -144,6 +144,6 @@ GreenAnt Apps is not responsible for personal information you choose to share th
 
 ## 11. Contact Us
 
-If you have any questions or concerns about this Privacy Policy, or if you need to report abusive behavior within our communication system, please contact us through the TestCircle app via **Menu → About → Contact** or directly at:
+If you have any questions or concerns about this Privacy Policy, or if you need to report abusive behaviour within our communication system, please contact us through the TestCircle app via **Menu → About → Contact** or directly at:
 
 **greenantapps@gmail.com**

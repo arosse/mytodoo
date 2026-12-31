@@ -4,7 +4,7 @@ lang: de
 {% include legal_languages.html app="testcircle" %}
 
 # Datenschutzerklärung
-*Zuletzt aktualisiert: November 2026*
+*Zuletzt aktualisiert: Dezember 2026*
 
 **TestCircle** wird von **GreenAnt Apps** entwickelt, dem Verantwortlichen für die über die App verarbeiteten personenbezogenen Daten (Kontakt: greenantapps@gmail.com).
 
@@ -61,7 +61,7 @@ Wir verwenden Ihre Informationen ausschließlich, um die Plattform TestCircle zu
 - Um eine KI-gestützte Zusammenfassung des Feedbacks zu Ihrer App zu erstellen
 - Um das Feedback von Testern automatisch in die App-Sprache des Entwicklers zu übersetzen
 - Um Chat-Nachrichten automatisch in die App-Sprache des Empfängers zu übersetzen, wenn beim Absender oder beim Empfänger die Option „Automatische Übersetzung“ des Chats aktiviert ist (sie ist standardmäßig aktiviert und kann in jedem Chat deaktiviert werden)
-- Um Missbrauch, Belästigung oder Inhalte von geringer Qualität zu erkennen und zu ahnden (über unser In-App-Meldesystem für Test-Feedback, Textbestätigungsaufforderungen für Nachrichten und E-Mail-Meldungen von Nutzern)
+- Um Missbrauch, Belästigung oder Inhalte von geringer Qualität zu erkennen und zu ahnden (über unser In-App-Meldesystem für Test-Feedback einschließlich einer KI-gestützten Prüfung von gemeldetem Feedback, Textbestätigungsaufforderungen für Nachrichten und E-Mail-Meldungen von Nutzern)
 
 Wir verkaufen Ihre Daten nicht, verwenden sie nicht für Werbung und geben sie nicht an Dritte weiter, außer wie in Abschnitt 3 beschrieben.
 
@@ -72,7 +72,7 @@ Wir verkaufen Ihre Daten nicht, verwenden sie nicht für Werbung und geben sie n
 TestCircle nutzt die folgenden Dienste von Drittanbietern:
 
 - **Firebase (Google)**: Authentifizierung, Datenbank, Dateispeicherung und Push-Benachrichtigungen. Es gilt die Datenschutzerklärung von Google unter [policies.google.com/privacy](https://policies.google.com/privacy).
-- **Google AI (Gemini API)**: wird verwendet, um (1) eine Zusammenfassung des Tester-Feedbacks für Entwickler zu erstellen, (2) das Feedback von Testern automatisch in die App-Sprache des Entwicklers zu übersetzen und (3) Chat-Nachrichten zu übersetzen, wenn beim Absender oder beim Empfänger die Option „Automatische Übersetzung“ des Chats aktiviert ist (standardmäßig aktiviert). Für diese Zwecke wird nur der zusammenzufassende bzw. zu übersetzende Text gesendet (mit der Zielsprache der Übersetzung), ohne Name, E-Mail-Adresse, Kontoinformationen oder sonstige Kennungen. Ein Hinweis zu dieser Verarbeitung ist in dieser Erklärung enthalten, um die Anforderungen der DSGVO zu erfüllen.
+- **Google AI (Gemini API)**: wird verwendet, um (1) eine Zusammenfassung des Tester-Feedbacks für Entwickler zu erstellen, (2) das Feedback von Testern automatisch in die App-Sprache des Entwicklers zu übersetzen, (3) Chat-Nachrichten zu übersetzen, wenn beim Absender oder beim Empfänger die Option „Automatische Übersetzung“ des Chats aktiviert ist (standardmäßig aktiviert), und (4) gemeldetes Feedback zu prüfen: ob die Meldung berechtigt ist und ob das jüngste Feedback des gemeldeten Testers ein klares Muster von lieblosem oder unangemessenem Feedback zeigt. Dies kann zu einer automatischen Verwarnung führen, Konten werden jedoch niemals automatisch gesperrt. Für diese Zwecke wird nur der zusammenzufassende, zu übersetzende oder zu prüfende Text gesendet, zusammen mit der Zielsprache der Übersetzung oder, bei gemeldetem Feedback, den App-Namen, dem Grund der Meldung und, falls erforderlich, den als Testnachweis für diese App gesendeten Screenshots, ohne Name, E-Mail-Adresse, Kontoinformationen oder sonstige Kennungen. Ein Hinweis zu dieser Verarbeitung ist in dieser Erklärung enthalten, um die Anforderungen der DSGVO zu erfüllen.
 - **Google Play**: Tester greifen über den Track für geschlossene Tests im Google Play Store auf Ihre App zu.
 - **Google Play Billing**: wickelt In-App-Käufe ab (Credits, Sichtbarkeits-Boosts und optionale Unterstützungsbeträge). Google verwaltet Ihre Zahlungsdaten; wir erhalten nur eine Kaufbestätigung.
 

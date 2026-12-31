@@ -4,7 +4,7 @@ lang: id
 {% include legal_languages.html app="testcircle" %}
 
 # Kebijakan Privasi
-*Terakhir diperbarui: November 2026*
+*Terakhir diperbarui: Desember 2026*
 
 **TestCircle** dikembangkan oleh **GreenAnt Apps**, yang bertindak sebagai pengendali data pribadi yang diproses melalui aplikasi ini (kontak: greenantapps@gmail.com).
 
@@ -61,7 +61,7 @@ Kami menggunakan informasi Anda semata-mata untuk mengoperasikan platform TestCi
 - Untuk membuat ringkasan berbantuan AI atas masukan yang diterima aplikasi Anda
 - Untuk menerjemahkan masukan penguji secara otomatis ke bahasa aplikasi developer
 - Untuk menerjemahkan pesan obrolan secara otomatis ke bahasa aplikasi penerima, jika pengirim atau penerima mengaktifkan opsi "Terjemahan otomatis" pada obrolan tersebut (opsi ini aktif secara default dan dapat dinonaktifkan di obrolan mana pun)
-- Untuk mendeteksi dan menangani penyalahgunaan, pelecehan, atau konten berkualitas rendah (melalui sistem penandaan dalam aplikasi untuk masukan pengujian, perintah verifikasi teks untuk pesan, dan laporan email pengguna)
+- Untuk mendeteksi dan menangani penyalahgunaan, pelecehan, atau konten berkualitas rendah (melalui sistem penandaan dalam aplikasi untuk masukan pengujian, termasuk pemeriksaan masukan yang dilaporkan dengan bantuan AI, perintah verifikasi teks untuk pesan, dan laporan email pengguna)
 
 Kami tidak menjual data Anda, tidak menggunakannya untuk iklan, dan tidak membagikannya kepada pihak ketiga kecuali sebagaimana dijelaskan dalam Bagian 3.
 
@@ -72,7 +72,7 @@ Kami tidak menjual data Anda, tidak menggunakannya untuk iklan, dan tidak membag
 TestCircle menggunakan layanan pihak ketiga berikut:
 
 - **Firebase (Google):** autentikasi, basis data, penyimpanan file, dan notifikasi push. Tunduk pada Kebijakan Privasi Google di [policies.google.com/privacy](https://policies.google.com/privacy).
-- **Google AI (Gemini API):** digunakan untuk (1) membuat ringkasan masukan penguji bagi developer, (2) menerjemahkan masukan penguji secara otomatis ke bahasa aplikasi developer, dan (3) menerjemahkan pesan obrolan ketika pengirim atau penerima mengaktifkan opsi "Terjemahan otomatis" pada obrolan tersebut (aktif secara default). Hanya teks yang akan diringkas atau diterjemahkan yang dikirim untuk tujuan ini (beserta bahasa tujuan terjemahan), tanpa nama, email, informasi akun, atau pengenal lainnya. Catatan tentang pemrosesan ini disertakan dalam kebijakan ini sesuai dengan persyaratan GDPR.
+- **Google AI (Gemini API):** digunakan untuk (1) membuat ringkasan masukan penguji bagi developer, (2) menerjemahkan masukan penguji secara otomatis ke bahasa aplikasi developer, (3) menerjemahkan pesan obrolan ketika pengirim atau penerima mengaktifkan opsi "Terjemahan otomatis" pada obrolan tersebut (aktif secara default), dan (4) memeriksa masukan yang dilaporkan: apakah laporan tersebut beralasan, dan apakah masukan terbaru dari penguji yang dilaporkan menunjukkan pola yang jelas berupa masukan asal-asalan atau tidak pantas. Hal ini dapat menghasilkan peringatan otomatis, tetapi akun tidak pernah ditangguhkan secara otomatis. Hanya teks yang akan diringkas, diterjemahkan, atau diperiksa yang dikirim untuk tujuan ini, beserta bahasa tujuan terjemahan atau, untuk masukan yang dilaporkan, nama aplikasi, alasan laporan, dan jika diperlukan, tangkapan layar yang dikirim sebagai bukti pengujian aplikasi tersebut, tanpa nama, email, informasi akun, atau pengenal lainnya. Catatan tentang pemrosesan ini disertakan dalam kebijakan ini sesuai dengan persyaratan GDPR.
 - **Google Play:** penguji mengakses aplikasi Anda melalui jalur pengujian tertutup Google Play Store.
 - **Google Play Billing:** memproses pembelian dalam aplikasi (kredit, Boost Visibilitas, dan tip dukungan opsional). Google menangani detail pembayaran Anda; kami hanya menerima konfirmasi pembelian.
 

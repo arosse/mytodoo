@@ -4,7 +4,7 @@ lang: pl
 {% include legal_languages.html app="testcircle" %}
 
 # Polityka prywatności
-*Ostatnia aktualizacja: listopad 2026*
+*Ostatnia aktualizacja: grudzień 2026*
 
 **TestCircle** jest rozwijana przez **GreenAnt Apps**, które jest administratorem danych osobowych przetwarzanych za pośrednictwem aplikacji (kontakt: greenantapps@gmail.com).
 
@@ -61,7 +61,7 @@ Wykorzystujemy Twoje informacje wyłącznie do działania platformy TestCircle:
 - Aby generować z pomocą AI podsumowanie opinii otrzymanych o Twojej aplikacji
 - Aby automatycznie tłumaczyć opinie testerów na język aplikacji dewelopera
 - Aby automatycznie tłumaczyć wiadomości czatu na język aplikacji odbiorcy, gdy nadawca lub odbiorca ma włączoną opcję „Tłumaczenie automatyczne” czatu (jest włączona domyślnie i można ją wyłączyć w dowolnym czacie)
-- Aby wykrywać nadużycia, nękanie lub treści niskiej jakości i na nie reagować (za pomocą naszego systemu zgłaszania opinii testowych, monitów weryfikacji tekstu wiadomości oraz zgłoszeń użytkowników przesyłanych e-mailem)
+- Aby wykrywać nadużycia, nękanie lub treści niskiej jakości i na nie reagować (za pomocą naszego systemu zgłaszania opinii testowych, w tym wspomaganej przez AI weryfikacji zgłoszonych opinii, monitów weryfikacji tekstu wiadomości oraz zgłoszeń użytkowników przesyłanych e-mailem)
 
 Nie sprzedajemy Twoich danych, nie wykorzystujemy ich do celów reklamowych ani nie udostępniamy ich osobom trzecim, z wyjątkiem przypadków opisanych w sekcji 3.
 
@@ -72,7 +72,7 @@ Nie sprzedajemy Twoich danych, nie wykorzystujemy ich do celów reklamowych ani 
 TestCircle korzysta z następujących usług podmiotów trzecich:
 
 - **Firebase (Google)**: uwierzytelnianie, baza danych, przechowywanie plików i powiadomienia push. Podlega Polityce prywatności Google: [policies.google.com/privacy](https://policies.google.com/privacy).
-- **Google AI (Gemini API)**: służy do (1) generowania podsumowania opinii testerów dla deweloperów, (2) automatycznego tłumaczenia opinii testerów na język aplikacji dewelopera oraz (3) tłumaczenia wiadomości czatu, gdy nadawca lub odbiorca ma włączoną opcję „Tłumaczenie automatyczne” czatu (domyślnie włączona). W tych celach wysyłany jest wyłącznie tekst do podsumowania lub przetłumaczenia (wraz z językiem docelowym tłumaczenia), bez imienia i nazwiska, adresu e-mail, danych konta ani innych identyfikatorów. Informacja o tym przetwarzaniu jest zawarta w niniejszej polityce zgodnie z wymogami RODO.
+- **Google AI (Gemini API)**: służy do (1) generowania podsumowania opinii testerów dla deweloperów, (2) automatycznego tłumaczenia opinii testerów na język aplikacji dewelopera, (3) tłumaczenia wiadomości czatu, gdy nadawca lub odbiorca ma włączoną opcję „Tłumaczenie automatyczne” czatu (domyślnie włączona), oraz (4) sprawdzania zgłoszonych opinii: czy zgłoszenie jest uzasadnione i czy ostatnie opinie zgłoszonego testera wykazują wyraźny wzorzec opinii niedbałych lub niewłaściwych. Może to skutkować automatycznym ostrzeżeniem, ale konta nigdy nie są zawieszane automatycznie. W tych celach wysyłany jest wyłącznie tekst do podsumowania, przetłumaczenia lub sprawdzenia, wraz z językiem docelowym tłumaczenia lub, w przypadku zgłoszonych opinii, nazwami aplikacji, powodem zgłoszenia i, w razie potrzeby, zrzutami ekranu przesłanymi jako dowód testowania tej aplikacji, bez imienia i nazwiska, adresu e-mail, danych konta ani innych identyfikatorów. Informacja o tym przetwarzaniu jest zawarta w niniejszej polityce zgodnie z wymogami RODO.
 - **Google Play**: testerzy uzyskują dostęp do Twojej aplikacji przez ścieżkę testów zamkniętych w Sklepie Google Play.
 - **Google Play Billing**: obsługuje zakupy w aplikacji (kredyty, boosty widoczności i opcjonalne napiwki wsparcia). Dane płatności obsługuje Google; otrzymujemy wyłącznie potwierdzenie zakupu.
 

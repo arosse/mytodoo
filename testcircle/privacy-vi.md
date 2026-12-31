@@ -4,7 +4,7 @@ lang: vi
 {% include legal_languages.html app="testcircle" %}
 
 # Chính sách quyền riêng tư
-*Cập nhật lần cuối: tháng 11 năm 2026*
+*Cập nhật lần cuối: tháng 12 năm 2026*
 
 **TestCircle** do **GreenAnt Apps** phát triển. GreenAnt Apps là bên kiểm soát dữ liệu cá nhân được xử lý thông qua ứng dụng (liên hệ: greenantapps@gmail.com).
 
@@ -61,7 +61,7 @@ Chúng tôi chỉ sử dụng thông tin của bạn để vận hành nền t�
 - Để tạo bản tóm tắt phản hồi nhận được cho ứng dụng của bạn với sự hỗ trợ của AI
 - Để tự động dịch phản hồi của người thử nghiệm sang ngôn ngữ ứng dụng của nhà phát triển
 - Để tự động dịch tin nhắn trò chuyện sang ngôn ngữ ứng dụng của người nhận, khi người gửi hoặc người nhận bật tùy chọn "Dịch tự động" của cuộc trò chuyện (tùy chọn này được bật theo mặc định và có thể tắt trong bất kỳ cuộc trò chuyện nào)
-- Để phát hiện và xử lý hành vi lạm dụng, quấy rối hoặc nội dung chất lượng thấp (thông qua hệ thống cờ báo trong ứng dụng đối với phản hồi thử nghiệm, lời nhắc xác minh văn bản đối với tin nhắn và báo cáo của người dùng qua email)
+- Để phát hiện và xử lý hành vi lạm dụng, quấy rối hoặc nội dung chất lượng thấp (thông qua hệ thống cờ báo trong ứng dụng đối với phản hồi thử nghiệm, bao gồm việc kiểm tra phản hồi bị báo cáo với sự hỗ trợ của AI, lời nhắc xác minh văn bản đối với tin nhắn và báo cáo của người dùng qua email)
 
 Chúng tôi không bán dữ liệu của bạn, không dùng dữ liệu đó cho quảng cáo, cũng không chia sẻ với bên thứ ba, trừ những trường hợp được mô tả trong Mục 3.
 
@@ -72,7 +72,7 @@ Chúng tôi không bán dữ liệu của bạn, không dùng dữ liệu đó c
 TestCircle sử dụng các dịch vụ của bên thứ ba sau:
 
 - **Firebase (Google):** xác thực, cơ sở dữ liệu, lưu trữ tệp và thông báo đẩy. Tuân theo Chính sách quyền riêng tư của Google tại [policies.google.com/privacy](https://policies.google.com/privacy).
-- **Google AI (Gemini API):** được dùng để (1) tạo bản tóm tắt phản hồi của người thử nghiệm cho nhà phát triển, (2) tự động dịch phản hồi của người thử nghiệm sang ngôn ngữ ứng dụng của nhà phát triển, và (3) dịch tin nhắn trò chuyện khi người gửi hoặc người nhận bật tùy chọn "Dịch tự động" của cuộc trò chuyện (được bật theo mặc định). Chỉ phần văn bản cần tóm tắt hoặc dịch được gửi đi cho các mục đích này (cùng với ngôn ngữ cần dịch sang), không kèm tên, email, thông tin tài khoản hay bất kỳ thông tin nhận dạng nào khác. Chính sách này có nêu về việc xử lý đó để tuân thủ các yêu cầu của GDPR.
+- **Google AI (Gemini API):** được dùng để (1) tạo bản tóm tắt phản hồi của người thử nghiệm cho nhà phát triển, (2) tự động dịch phản hồi của người thử nghiệm sang ngôn ngữ ứng dụng của nhà phát triển, (3) dịch tin nhắn trò chuyện khi người gửi hoặc người nhận bật tùy chọn "Dịch tự động" của cuộc trò chuyện (được bật theo mặc định), và (4) kiểm tra phản hồi bị báo cáo: báo cáo có hợp lý hay không, và phản hồi gần đây của người thử nghiệm bị báo cáo có cho thấy rõ xu hướng phản hồi hời hợt hoặc không phù hợp hay không. Việc này có thể dẫn đến cảnh báo tự động, nhưng tài khoản không bao giờ bị tạm ngưng tự động. Chỉ phần văn bản cần tóm tắt, dịch hoặc kiểm tra được gửi đi cho các mục đích này, cùng với ngôn ngữ cần dịch sang hoặc, đối với phản hồi bị báo cáo, tên ứng dụng, lý do báo cáo và, khi cần, ảnh chụp màn hình được gửi làm bằng chứng thử nghiệm ứng dụng đó, không kèm tên, email, thông tin tài khoản hay bất kỳ thông tin nhận dạng nào khác. Chính sách này có nêu về việc xử lý đó để tuân thủ các yêu cầu của GDPR.
 - **Google Play:** người thử nghiệm truy cập ứng dụng của bạn qua kênh thử nghiệm khép kín trên Google Play Store.
 - **Google Play Billing:** xử lý các giao dịch mua trong ứng dụng (tín dụng, Tăng cường hiển thị và các khoản ủng hộ tùy chọn). Google xử lý thông tin thanh toán của bạn; chúng tôi chỉ nhận xác nhận giao dịch mua.
 
